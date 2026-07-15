@@ -1,2 +1,11 @@
-# Smart-Stadiums-and-Tournament-Operations
-Built a GenAI-enabled solution that enhanced stadium operations and the overall experience for fans, organizers, volunteers, or venue staff. The solution designed upon Neo-Brutalism theme with the help of Figma. It comprised every attributes and parameters to keep the fans engaged and nano AI that answers on spot queries.
+
+  # GenAI Stadium Operations Solution
+
+  This is a code bundle for GenAI Stadium Operations Solution. The original project is available at https://www.figma.com/design/HXLBlFrf0ToJTSMLX3IpCT/GenAI-Stadium-Operations-Solution.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
